@@ -11,6 +11,7 @@ async function sendPurchaseEmail() {
         alert("Completa todos los campos antes de enviar el pedido.");
         return;
     }
+
     document.getElementById("send-request").textContent = "Enviando...";
     await emailjs.send(
         "service_t7zdcav",
